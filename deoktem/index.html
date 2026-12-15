@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>덕템일기 — 생활이 조금 편해지는 오늘의 발견</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="직접 비교하고 고른 실속템 모음, 덕템일기. 인스타그램과 스레드에서 소개한 생활 아이템을 한곳에 모았습니다.">
+<meta name="theme-color" content="#FDF6EE">
+<link rel="canonical" href="https://bbokjassi3-crypto.github.io/jain/deoktem/">
+<link rel="icon" href="assets/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="덕템일기">
+<meta property="og:title" content="덕템일기 — 생활이 조금 편해지는 오늘의 발견">
+<meta property="og:description" content="직접 비교하고 고른 실속템 모음. 인스타그램·스레드에서 소개한 생활 아이템을 한곳에 모았습니다.">
+<meta property="og:url" content="https://bbokjassi3-crypto.github.io/jain/deoktem/">
+<meta property="og:image" content="https://bbokjassi3-crypto.github.io/jain/deoktem/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="덕템일기 — 생활이 조금 편해지는 오늘의 발견">
+<meta name="twitter:description" content="직접 비교하고 고른 실속템 모음.">
+<meta name="twitter:image" content="https://bbokjassi3-crypto.github.io/jain/deoktem/assets/og.png">
+<style>
+  :root{
+    --cream:#FDF6EE;
+    --card:#FFFFFF;
+    --ink:#3A2A24;
+    --ink-soft:#6B5A52;
+    --ink-faint:#9A8980;
+    --coral:#E4785F;
+    --coral-deep:#C75D46;
+    --coral-soft:#FBE7DF;
+    --line:#F0E2D5;
+    --shadow:0 6px 20px rgba(120,80,60,.10), 0 1px 3px rgba(120,80,60,.06);
+    --shadow-hover:0 10px 28px rgba(120,80,60,.16), 0 2px 6px rgba(120,80,60,.08);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:520px;
+    margin:0 auto;
+    padding:36px 20px 44px;
+  }
+
+  /* ── header ── */
+  header{text-align:center;padding:4px 0 8px}
+  .logo{
+    width:88px;height:88px;
+    display:block;margin:0 auto 14px;
+    border-radius:26px;
+    box-shadow:0 4px 14px rgba(200,140,110,.18);
+  }
+  h1{
+    margin:0;
+    font-size:26px;
+    line-height:1.3;
+    letter-spacing:-.4px;
+    font-weight:800;
+  }
+  .tagline{
+    margin:10px 0 0;
+    font-size:14.5px;
+    line-height:1.65;
+    color:var(--ink-soft);
+  }
+  .tagline span{display:block}
+  .tagline .accent{color:var(--coral-deep);font-weight:600}
+
+  /* ── section label ── */
+  .label{
+    display:flex;align-items:center;gap:10px;
+    margin:34px 0 14px;
+    font-size:12.5px;font-weight:700;letter-spacing:.6px;
+    color:var(--ink-faint);
+  }
+  .label::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* ── cards ── */
+  .card{
+    display:block;
+    background:var(--card);
+    border-radius:20px;
+    overflow:hidden;
+    text-decoration:none;
+    color:inherit;
+    box-shadow:var(--shadow);
+    margin-bottom:16px;
+    transition:transform .18s ease, box-shadow .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+  .card:active{transform:translateY(0);box-shadow:var(--shadow)}
+  .card:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+  .thumb{
+    display:block;width:100%;height:auto;aspect-ratio:1/1;
+    object-fit:cover;background:var(--coral-soft);
+  }
+  .card-body{padding:16px 18px 18px}
+  .card-title{
+    margin:0;
+    font-size:15.5px;
+    font-weight:700;
+    line-height:1.45;
+    letter-spacing:-.2px;
+    word-break:keep-all;
+  }
+  .card-desc{
+    margin:7px 0 0;
+    font-size:13.5px;
+    line-height:1.6;
+    color:var(--ink-soft);
+    word-break:keep-all;
+  }
+  .card-cta{
+    display:inline-flex;align-items:center;gap:5px;
+    margin-top:12px;
+    font-size:13px;font-weight:700;
+    color:var(--coral-deep);
+  }
+  .card-cta::after{content:"→";font-size:13px}
+
+  /* ── channels ── */
+  .channels{
+    display:flex;gap:10px;
+    margin-top:26px;
+  }
+  .channel{
+    flex:1;
+    display:flex;align-items:center;justify-content:center;
+    gap:6px;
+    padding:13px 10px;
+    background:var(--coral-soft);
+    border-radius:14px;
+    text-decoration:none;
+    color:var(--coral-deep);
+    font-size:14px;font-weight:700;
+    transition:background .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .channel:hover{background:#F8D9CE}
+  .channel:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+  .channel .handle{
+    font-size:12px;font-weight:500;color:#A97B6C;
+  }
+
+  /* ── footer ── */
+  footer{
+    margin-top:36px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+    text-align:center;
+  }
+  .disclosure{
+    margin:0;
+    font-size:11.5px;
+    line-height:1.7;
+    color:var(--ink-faint);
+  }
+  .copyright{
+    margin:12px 0 0;
+    font-size:11px;
+    color:#B9A79C;
+  }
+
+  @media (max-width:360px){
+    h1{font-size:23px}
+    .wrap{padding:28px 16px 36px}
+    .channels{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .card{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="logo" src="assets/logo.png" width="88" height="88" alt="덕템일기 로고 — 코랄색 장바구니와 반짝이">
+    <h1>덕템일기</h1>
+    <p class="tagline">
+      <span class="accent">생활이 조금 편해지는 오늘의 발견</span>
+      <span>직접 비교하고 고른 실속템 모음</span>
+    </p>
+  </header>
+
+  <p class="label">오늘의 발견</p>
+
+  <a class="card" href="https://link.coupang.com/a/juoU0yGZhc" target="_blank" rel="nofollow sponsored noopener">
+    <img class="thumb" src="assets/snowball.jpg" width="600" height="600" loading="lazy" alt="빈티지 랜턴 안에 산타와 크리스마스 트리 스노우볼이 놓인 모습">
+    <div class="card-body">
+      <h2 class="card-title">빈티지 랜턴 크리스마스 스노우볼 워터볼 오르골 무드등</h2>
+      <p class="card-desc">연말 분위기 내고 싶은데 큰 트리까지는 부담스러울 때, 창가에 하나.</p>
+      <span class="card-cta">쿠팡에서 보기</span>
+    </div>
+  </a>
+
+  <a class="card" href="https://link.coupang.com/a/juoKNVTbwa" target="_blank" rel="nofollow sponsored noopener">
+    <img class="thumb" src="assets/toycookie.jpg" width="600" height="600" loading="lazy" alt="풀무원 토이쿠키 만들기 크리스마스 에디션 제품 상자와 완성된 쿠키">
+    <div class="card-body">
+      <h2 class="card-title">풀무원 토이쿠키 만들기 크리스마스 에디션 (냉동, 140g)</h2>
+      <p class="card-desc">아이랑 집에서 크리스마스 쿠키 만들기, 4색 반죽에 모양틀까지 들어 있어요.</p>
+      <span class="card-cta">쿠팡에서 보기</span>
+    </div>
+  </a>
+
+  <div class="channels">
+    <a class="channel" href="https://www.instagram.com/deoktem_ilgi/" target="_blank" rel="noopener">
+      인스타그램 <span class="handle">@deoktem_ilgi</span>
+    </a>
+    <a class="channel" href="https://www.threads.com/@deoktem_ilgi" target="_blank" rel="noopener">
+      스레드 <span class="handle">@deoktem_ilgi</span>
+    </a>
+  </div>
+
+  <footer>
+    <p class="disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="copyright">© 덕템일기</p>
+  </footer>
+
+</div>
+</body>
+</html>
