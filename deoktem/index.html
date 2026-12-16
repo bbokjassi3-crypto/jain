@@ -47,9 +47,9 @@
     -webkit-font-smoothing:antialiased;
   }
   .wrap{
-    max-width:520px;
+    max-width:560px;
     margin:0 auto;
-    padding:36px 20px 44px;
+    padding:32px 16px 44px;
   }
 
   /* ── header ── */
@@ -86,15 +86,20 @@
   .label::after{content:"";flex:1;height:1px;background:var(--line)}
 
   /* ── cards ── */
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:10px;
+  }
   .card{
-    display:block;
+    display:flex;
+    flex-direction:column;
     background:var(--card);
-    border-radius:20px;
+    border-radius:14px;
     overflow:hidden;
     text-decoration:none;
     color:inherit;
     box-shadow:var(--shadow);
-    margin-bottom:16px;
     transition:transform .18s ease, box-shadow .18s ease;
     -webkit-tap-highlight-color:transparent;
   }
@@ -105,29 +110,35 @@
     display:block;width:100%;height:auto;aspect-ratio:1/1;
     object-fit:cover;background:var(--coral-soft);
   }
-  .card-body{padding:16px 18px 18px}
+  .card-body{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:9px 10px 11px;
+  }
   .card-title{
     margin:0;
-    font-size:15.5px;
+    font-size:12px;
     font-weight:700;
-    line-height:1.45;
+    line-height:1.38;
     letter-spacing:-.2px;
     word-break:keep-all;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
   }
   .card-desc{
-    margin:7px 0 0;
-    font-size:13.5px;
-    line-height:1.6;
-    color:var(--ink-soft);
-    word-break:keep-all;
+    display:none;
   }
   .card-cta{
-    display:inline-flex;align-items:center;gap:5px;
-    margin-top:12px;
-    font-size:13px;font-weight:700;
+    display:inline-flex;align-items:center;gap:3px;
+    margin-top:7px;
+    font-size:11px;font-weight:700;
     color:var(--coral-deep);
   }
-  .card-cta::after{content:"→";font-size:13px}
+  .card-cta::after{content:"→";font-size:11px}
 
   /* ── channels ── */
   .channels{
@@ -198,6 +209,7 @@
 
   <p class="label">오늘의 발견</p>
 
+  <div class="cards">
   <a class="card" href="https://link.coupang.com/a/juoU0yGZhc" target="_blank" rel="nofollow sponsored noopener">
     <img class="thumb" src="assets/snowball.jpg" width="600" height="600" loading="lazy" alt="빈티지 랜턴 안에 산타와 크리스마스 트리 스노우볼이 놓인 모습">
     <div class="card-body">
@@ -242,6 +254,7 @@
       <span class="card-cta">쿠팡에서 보기</span>
     </div>
   </a>
+  </div>
 
   <div class="channels">
     <a class="channel" href="https://www.instagram.com/deoktem_ilgi/" target="_blank" rel="noopener">
